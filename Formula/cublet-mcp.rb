@@ -19,6 +19,7 @@ class CubletMcp < Formula
 
   def install
     bin.install "bin/cublet-cleaner"
+    bin.install_symlink "cublet-cleaner" => "cublet-mcp"
     (share/"cublet").install Dir["share/cublet/*"]
     doc.install "LICENSE"
     doc.install "THIRD_PARTY_NOTICES.txt" if File.exist?("THIRD_PARTY_NOTICES.txt")
