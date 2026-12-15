@@ -1,9 +1,9 @@
 cask "cublet" do
   arch arm: "arm64", intel: "x64"
 
-  version "0.7.0"
-  sha256 arm:   "19255e6149ffd3cb6956df5a2cb5ff7c193930dde398775f7992128aa42b8165",
-         intel: "5ca1c0400b4bf4d95cc5d6c8c37cc58ecee95bc02491db62f4133c6a2b769f50"
+  version "0.7.1"
+  sha256 arm:   "f7140eb1bfac75ae0b1a03577da0a4da15613e9dd6252ddbcf17192f034e77b2",
+         intel: "235bc3f57fe8f213ef6f00ff1863a75db2260dfd1bfc4b9fedec691da660fb31"
 
   url "https://downloads.cublet.cc/releases/#{version}/#{arch}/Cublet-#{version}-#{arch}.dmg"
   name "Cublet"
