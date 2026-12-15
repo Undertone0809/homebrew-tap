@@ -1,19 +1,19 @@
 class CubletMcp < Formula
   desc "Standalone zero-Electron macOS disk analyzer and local MCP cleaner kernel"
   homepage "https://cublet.cc/mcp-disk-cleaner/"
-  version "0.7.0"
+  version "0.7.1"
   license "MIT"
 
   depends_on :macos
 
   on_macos do
     on_arm do
-      url "https://downloads.cublet.cc/releases/0.7.0/arm64/cublet-cleaner-0.7.0-arm64.tar.gz"
-      sha256 "ea012cfad52c6626a1ce777156c6987fbd099c217933e1f200543cb8e6490291"
+      url "https://downloads.cublet.cc/releases/0.7.1/arm64/cublet-cleaner-0.7.1-arm64.tar.gz"
+      sha256 "2d1877a308919bce2250707d9c4178f5a2a2747b5cc6743df4e7dd3ea87be325"
     end
     on_intel do
-      url "https://downloads.cublet.cc/releases/0.7.0/x64/cublet-cleaner-0.7.0-x64.tar.gz"
-      sha256 "910ae9b2529b4b2d1b2a2826523b5db0c9b639cb70c6adb580acae8695c17c80"
+      url "https://downloads.cublet.cc/releases/0.7.1/x64/cublet-cleaner-0.7.1-x64.tar.gz"
+      sha256 "1773d5d8083b2198e5455ece30ba87b4f75db7cc44f6f49a17351628ec3e7326"
     end
   end
 
